@@ -1,0 +1,29 @@
+{
+  "Random Forest": {
+    "accuracy": 0.8375,
+    "precision": 0.822,
+    "recall": 0.8351,
+    "f1_score": 0.8285,
+    "roc_auc": 0.9302,
+    "cv_mean": 0.8494,
+    "cv_std": 0.0054
+  },
+  "Logistic Regression": {
+    "accuracy": 0.885,
+    "precision": 0.8944,
+    "recall": 0.8564,
+    "f1_score": 0.875,
+    "roc_auc": 0.9532,
+    "cv_mean": 0.8788,
+    "cv_std": 0.013
+  },
+  "KNN": {
+    "accuracy": 0.7975,
+    "precision": 0.8023,
+    "recall": 0.7553,
+    "f1_score": 0.7781,
+    "roc_auc": 0.874,
+    "cv_mean": 0.8194,
+    "cv_std": 0.0124
+  }
+}
